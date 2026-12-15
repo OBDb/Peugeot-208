@@ -1,6 +1,24 @@
 command_id: 6A8.688.22D400|fc=1,din=C0
 test_cases:
 - expected_values:
+    208_RPM: 820
+  response: '688 05 62 D4 00 03 34 '
+- expected_values:
+    208_RPM: 976
+  response: '688 05 62 D4 00 03 D0 '
+- expected_values:
+    208_RPM: 1264
+  response: '688 05 62 D4 00 04 F0 '
+- expected_values:
+    208_RPM: 1279
+  response: '688 05 62 D4 00 04 FF '
+- expected_values:
+    208_RPM: 1308
+  response: '688 05 62 D4 00 05 1C '
+- expected_values:
+    208_RPM: 2287
+  response: '688 05 62 D4 00 08 EF '
+- expected_values:
     208_RPM: 748
   response: 6880562D40002EC
 - expected_values:

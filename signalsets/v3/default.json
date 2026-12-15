@@ -984,7 +984,7 @@
   "signals": [
     {"id": "208_NUM_GEAR_ENGAGEMENTS_N", "path": "Transmission", "fmt": { "len": 32, "max": 4294967295, "unit": "scalar" }, "name": "Number of gear engagements n"}
   ]},
-{ "hdr": "6A9", "rax": "689", "fcm1": true, "dbg": true, "cmd": {"22": "D750"}, "freq": 1,
+{ "hdr": "6A9", "rax": "689", "fcm1": true, "cmd": {"22": "D750"}, "freq": 1, "dbgfilter": { "to": 2020, "from": 2022 },
   "signals": [
     {"id": "208_NUM_ADDITIONAL_OIL", "path": "Transmission", "fmt": { "len": 32, "max": 4294967295, "unit": "scalar" }, "name": "Activation count, additional oil pump, ATN8 gearbox"}
   ]},

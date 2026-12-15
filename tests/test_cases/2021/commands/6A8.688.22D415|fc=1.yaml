@@ -1,6 +1,21 @@
 command_id: 6A8.688.22D415|fc=1
 test_cases:
 - expected_values:
+    208_ECT_6A8: 72.25999
+  response: '688 05 62 D4 15 0D 7E '
+- expected_values:
+    208_ECT_6A8: 78.75999
+  response: '688 05 62 D4 15 0D BF '
+- expected_values:
+    208_ECT_6A8: 84.75999
+  response: '688 05 62 D4 15 0D FB '
+- expected_values:
+    208_ECT_6A8: 85.55999
+  response: '688 05 62 D4 15 0E 03 '
+- expected_values:
+    208_ECT_6A8: 88.45999
+  response: '688 05 62 D4 15 0E 20 '
+- expected_values:
     208_ECT_6A8: 3.55999
   response: 6880562D4150ACF
 - expected_values:
