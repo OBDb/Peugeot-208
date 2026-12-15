@@ -1,6 +1,24 @@
 command_id: 6A8.688.22D462|fc=1
 test_cases:
 - expected_values:
+    208_CRANK_SPD: 819
+  response: '688 05 62 D4 62 06 66 '
+- expected_values:
+    208_CRANK_SPD: 1312
+  response: '688 05 62 D4 62 0A 40 '
+- expected_values:
+    208_CRANK_SPD: 1455.5
+  response: '688 05 62 D4 62 0B 5F '
+- expected_values:
+    208_CRANK_SPD: 1656.5
+  response: '688 05 62 D4 62 0C F1 '
+- expected_values:
+    208_CRANK_SPD: 1664.5
+  response: '688 05 62 D4 62 0D 01 '
+- expected_values:
+    208_CRANK_SPD: 2190
+  response: '688 05 62 D4 62 11 1C '
+- expected_values:
     208_CRANK_SPD: 476
   response: 6880562D46203B8
 - expected_values:

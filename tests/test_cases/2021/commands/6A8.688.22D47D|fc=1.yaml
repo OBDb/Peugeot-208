@@ -1,6 +1,21 @@
 command_id: 6A8.688.22D47D|fc=1
 test_cases:
 - expected_values:
+    208_OIL_T: 69.65999
+  response: '688 05 62 D4 7D 0D 64 '
+- expected_values:
+    208_OIL_T: 78.85999
+  response: '688 05 62 D4 7D 0D C0 '
+- expected_values:
+    208_OIL_T: 81.95999
+  response: '688 05 62 D4 7D 0D DF '
+- expected_values:
+    208_OIL_T: 83.65999
+  response: '688 05 62 D4 7D 0D F0 '
+- expected_values:
+    208_OIL_T: 85.45999
+  response: '688 05 62 D4 7D 0E 02 '
+- expected_values:
     208_OIL_T: 3.05999
   response: 6880562D47D0ACA
 - expected_values:
