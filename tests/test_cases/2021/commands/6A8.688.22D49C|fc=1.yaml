@@ -10,8 +10,8 @@ test_cases:
     208_ODO_6A8: 107824
   response: '688 07 62 D4 9C 00 01 A5 30 '
 - expected_values:
-    208_ODO_6A8: 107856
-  response: '688 07 62 D4 9C 00 01 A5 50 '
+    208_ODO_6A8: 107969
+  response: '688 07 62 D4 9C 00 01 A5 C1 '
 - expected_values:
     208_ODO_6A8: 105903
   response: 6880762D49C00019DAF

@@ -13,8 +13,8 @@ test_cases:
     208_OIL_T: 83.65999
   response: '688 05 62 D4 7D 0D F0 '
 - expected_values:
-    208_OIL_T: 85.45999
-  response: '688 05 62 D4 7D 0E 02 '
+    208_OIL_T: 85.35999
+  response: '688 05 62 D4 7D 0E 01 '
 - expected_values:
     208_OIL_T: 3.05999
   response: 6880562D47D0ACA
