@@ -7,11 +7,11 @@ test_cases:
     208_VSS_6A8: 67.88281
   response: '688 05 62 D4 02 21 F1 '
 - expected_values:
-    208_VSS_6A8: 88.10938
-  response: '688 05 62 D4 02 2C 0E '
+    208_VSS_6A8: 78.11719
+  response: '688 05 62 D4 02 27 0F '
 - expected_values:
-    208_VSS_6A8: 98.00781
-  response: '688 05 62 D4 02 31 01 '
+    208_VSS_6A8: 139.46875
+  response: '688 05 62 D4 02 45 BC '
 - expected_values:
     208_VSS_6A8: 0
   response: 6880562D4020000
