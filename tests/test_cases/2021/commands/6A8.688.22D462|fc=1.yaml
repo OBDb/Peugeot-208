@@ -28,5 +28,5 @@ test_cases:
     208_CRANK_SPD: 1925
   response: 6880562D4620F0A
 - expected_values:
-    208_CRANK_SPD: 2428
-  response: 6880562D46212F8
+    208_CRANK_SPD: 2710
+  response: 6880562D462152C
