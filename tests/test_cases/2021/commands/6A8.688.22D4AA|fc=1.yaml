@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     208_SET_SPD_ELEC_COOLING: 0
   response: 6880462D4AA00
+- expected_values:
+    208_SET_SPD_ELEC_COOLING: 61
+  response: 6880462D4AA3D
