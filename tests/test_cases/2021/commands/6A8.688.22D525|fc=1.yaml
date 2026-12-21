@@ -1,8 +1,8 @@
 command_id: 6A8.688.22D525|fc=1
 test_cases:
 - expected_values:
-    208_DPF_AVG_DIST_REGEN: 256.6875
+    208_DPF_AVG_DIST_REGEN: 177
   response: 6880562D5250B10
 - expected_values:
-    208_DPF_AVG_DIST_REGEN: 2640.6875
+    208_DPF_AVG_DIST_REGEN: 186.3125
   response: 6880562D5250BA5
