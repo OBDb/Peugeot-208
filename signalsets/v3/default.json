@@ -336,7 +336,7 @@
   "signals": [
     {"id": "208_DPF_REGEN_STAT", "path": "Engine", "name": "Particulate filter regeneration status", "fmt": {"len": 8, "map": {
           "0": { "description": "Not regenerating", "value": "Not regenerating" },
-          "1": { "description": "Regenerating", "value": "Regenerating" }
+          "1": { "description": "Regenerating",     "value": "Regenerating" }
         }}
     }
   ]},
