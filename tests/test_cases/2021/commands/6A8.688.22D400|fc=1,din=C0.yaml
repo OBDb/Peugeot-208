@@ -22,11 +22,11 @@ test_cases:
     208_RPM: 746
   response: 6880562D40002EA
 - expected_values:
+    208_RPM: 1280
+  response: 6880562D4000500
+- expected_values:
     208_RPM: 1791
   response: 6880562D40006FF
-- expected_values:
-    208_RPM: 1793
-  response: 6880562D4000701
 - expected_values:
     208_RPM: 3130
   response: 6880562D4000C3A
