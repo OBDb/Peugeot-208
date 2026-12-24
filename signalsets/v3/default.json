@@ -326,7 +326,7 @@
   ]},
 { "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D519"}, "freq": 30, "dbgfilter": { "to": 2020, "from": 2022 },
   "signals": [
-    {"id": "208_DPF_DIST_SINCE_REGEN", "path": "Engine", "fmt": { "len": 16, "blsb": true, "max": 4095, "div": 16, "unit": "kilometers" }, "name": "Distance traveled since the last regeneration"}
+    {"id": "208_DPF_DIST_SINCE_REGEN", "path": "Engine", "fmt": { "len": 16, "max": 4095, "div": 16, "unit": "kilometers" }, "name": "Distance traveled since the last regeneration"}
   ]},
 { "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D520"}, "freq": 1, "dbgfilter": { "to": 2020, "from": 2022 },
   "signals": [
@@ -334,15 +334,19 @@
   ]},
 { "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D521"}, "freq": 1, "dbgfilter": { "to": 2020, "from": 2022 },
   "signals": [
-    {"id": "208_DPF_REGEN_STAT", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Particulate filter regeneration status"}
+    {"id": "208_DPF_REGEN_STAT", "path": "Engine", "name": "Particulate filter regeneration status", "fmt": {"len": 8, "map": {
+          "0": { "description": "Not regenerating", "value": "Not regenerating" },
+          "1": { "description": "Regenerating",     "value": "Regenerating" }
+        }}
+    }
   ]},
 { "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D525"}, "freq": 3600, "dbgfilter": { "to": 2020, "from": 2022 },
   "signals": [
-    {"id": "208_DPF_AVG_DIST_REGEN", "path": "Engine", "fmt": { "len": 16, "blsb": true, "max": 4095, "div": 16, "unit": "kilometers" }, "name": "Average distance per regeneration over the last 10"}
+    {"id": "208_DPF_AVG_DIST_REGEN", "path": "Engine", "fmt": { "len": 16, "max": 4095, "div": 16, "unit": "kilometers" }, "name": "Average distance per regeneration over the last 10"}
   ]},
 { "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D526"}, "freq": 30, "dbgfilter": { "to": 2020, "from": 2022 },
   "signals": [
-    {"id": "208_DPF_ADDITIVE_MASS", "path": "Engine", "fmt": { "len": 16, "blsb": true, "max": 511, "div": 128, "unit": "scalar" }, "name": "Additive mass in the particulate filter, grams"}
+    {"id": "208_DPF_SOOT_MASS", "path": "Engine", "fmt": { "len": 16, "max": 511, "div": 128, "unit": "scalar" }, "name": "Particulate filter soot mass, grams"}
   ]},
 { "hdr": "6A8", "rax": "688", "fcm1": true, "dbg": true, "cmd": {"22": "D527"}, "freq": 30,
   "signals": [
@@ -358,11 +362,11 @@
   ]},
 { "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D52F"}, "freq": 5, "dbgfilter": { "to": 2020, "from": 2022 },
   "signals": [
-    {"id": "208_DPF_SOOT_LOAD", "path": "Engine", "fmt": { "len": 16, "blsb": true, "max": 6399, "div": 10.24, "unit": "percent" }, "name": "Particulate filter soot clogging level"}
+    {"id": "208_DPF_SOOT_LOAD", "path": "Engine", "fmt": { "len": 16, "max": 6399, "div": 10.24, "unit": "percent" }, "name": "Particulate filter soot clogging level"}
   ]},
 { "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D530"}, "freq": 3600, "dbgfilter": { "to": 2020, "from": 2022 },
   "signals": [
-    {"id": "208_DPF_DIST_TO_REPLACE", "path": "Engine", "fmt": { "len": 16, "blsb": true, "max": 524272, "min": -524288, "mul": 16, "sign": true, "unit": "kilometers" }, "name": "Distance remaining before particulate filter replacement"}
+    {"id": "208_DPF_DIST_TO_REPLACE", "path": "Engine", "fmt": { "len": 16, "max": 524272, "min": -524288, "mul": 16, "sign": true, "unit": "kilometers" }, "name": "Distance remaining before particulate filter replacement"}
   ]},
 { "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D531"}, "freq": 3600, "dbgfilter": { "to": 2020, "from": 2022 },
   "signals": [
@@ -386,11 +390,11 @@
   ]},
 { "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D544"}, "freq": 1, "dbgfilter": { "to": 2020, "from": 2022 },
   "signals": [
-    {"id": "208_DPF_OUT_P", "path": "Engine", "fmt": { "len": 16, "blsb": true, "max": 32.76, "min": -32.76, "div": 1000, "sign": true, "unit": "bars" }, "name": "Exhaust gas pressure at the particulate filter outlet"}
+    {"id": "208_DPF_OUT_P", "path": "Engine", "fmt": { "len": 16, "max": 32.76, "min": -32.76, "div": 1000, "sign": true, "unit": "bars" }, "name": "Exhaust gas pressure at the particulate filter outlet"}
   ]},
 { "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D54A"}, "freq": 5, "dbgfilter": { "to": 2020, "from": 2022 },
   "signals": [
-    {"id": "208_DPF_SOOT_OPEN_LOOP", "path": "Engine", "fmt": { "len": 16, "blsb": true, "max": 63.99, "div": 1024, "unit": "gramsPerLiter" }, "name": "Particulate filter soot load, open loop estimate"}
+    {"id": "208_DPF_SOOT_OPEN_LOOP", "path": "Engine", "fmt": { "len": 16, "max": 63.99, "div": 1024, "unit": "gramsPerLiter" }, "name": "Particulate filter soot load, open loop estimate"}
   ]},
 { "hdr": "6A8", "rax": "688", "fcm1": true, "cmd": {"22": "D54B"}, "freq": 5, "dbgfilter": { "to": 2020, "from": 2022 },
   "signals": [
