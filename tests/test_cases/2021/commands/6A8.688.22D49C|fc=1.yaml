@@ -22,5 +22,5 @@ test_cases:
     208_ODO_6A8: 105984
   response: 6880762D49C00019E00
 - expected_values:
-    208_ODO_6A8: 108032
-  response: 6880762D49C0001A600
+    208_ODO_6A8: 108288
+  response: 6880762D49C0001A700
