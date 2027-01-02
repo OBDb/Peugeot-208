@@ -1,5 +1,5 @@
 command_id: 6A8.688.22D530|fc=1
 test_cases:
 - expected_values:
-    208_DPF_DIST_TO_REPLACE: 255120
+    208_DPF_DIST_TO_REPLACE: 300000
   response: 6880562D530493E
